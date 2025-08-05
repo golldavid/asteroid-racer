@@ -1,4 +1,8 @@
 # Asteroid Racer
+Play it here: https://golldavid.github.io/asteroid-racer/
+
+![Asteroid Racer Screenshot](screenshot.png)
+
 A simple JavaScript learning project for practicing game development concepts. Created for educational purposes and personal development.
 
 ## Overview
@@ -17,4 +21,6 @@ A simple JavaScript learning project for practicing game development concepts. C
 To run the game, follow these steps:
 
 1. Clone the repository or download the project files.
-2. Open `index.html` in a web browser.
+2. Open `index.html` in a web browser. 
+
+Or play it under this link: https://golldavid.github.io/asteroid-racer/

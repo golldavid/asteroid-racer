@@ -1,9 +1,9 @@
 # Asteroid Racer
+A simple JavaScript learning project for practicing game development concepts. Created for educational purposes and personal development.
+
 Play it here: https://golldavid.github.io/asteroid-racer/
 
 ![Asteroid Racer Screenshot](screenshot.png)
-
-A simple JavaScript learning project for practicing game development concepts. Created for educational purposes and personal development.
 
 ## Overview
 "Asteroid Racer" is a 2D space-themed arcade game where players pilot a spaceship through asteroid fields while collecting energy cores. The game is built using HTML, CSS, and JavaScript, utilizing the HTML5 Canvas API for rendering graphics.

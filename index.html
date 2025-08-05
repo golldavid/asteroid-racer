@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asteroid Racer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main game container -->
+    <div>
+        <!-- Game canvas where all rendering takes place -->
+        <canvas id="gameCanvas" width="500" height="600"></canvas>
+        
+        <!-- Game UI and instructions -->
+        <div style="text-align: center; margin-top: 10px;">
+            <p>Score: <span id="score">0</span></p>
+            <p>Use ← → arrow keys to pilot your spaceship. </p>
+            <p>Press space to shoot lasers.</p>
+            <p style="font-size: 12px; color: #666;">Collect red energy cores, avoid asteroids!</p>
+        </div>
+    </div>
+    
+    <!-- Game logic and rendering -->
+    <script src="script.js"></script>
+</body>
+</html>
